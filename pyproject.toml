@@ -1,0 +1,25 @@
+[project]
+name = "github-release-notifier"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Kyrylo Korablov",email = "kyrylo.korablov@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pygithub (>=2.6.1,<3.0.0)",
+    "flask (>=3.1.1,<4.0.0)",
+    "slack-sdk (>=3.36.0,<4.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "github_release_notifier", from = "src"}]
+
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.12.3"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
